@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="GestionPedidos.Datos/GestionPedidos.Datos.csproj" />
+  <Project Path="GestionPedidos.LogicaNegocios/GestionPedidos.LogicaNegocios.csproj" />
+  <Project Path="GestionPedidos.Presentacion/GestionPedidos.Presentacion.csproj" />
+</Solution>
